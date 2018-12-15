@@ -1,5 +1,5 @@
 ### Requesting '/v1/gifs/random' for random gif
-```
+``
         SingleResultRequest srr = gs.getRandomEndpointRequestBuilder()
                 .setTag("food")
                 .setOnSuccess(new OnSingleSearchSuccess() {
@@ -14,10 +14,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/stickers/random' for random sticker
-```
+``
         SingleResultRequest srr = gs.getRandomStickerBuilder()
                 .setTag("food")
                 .setOnSuccess(new OnSingleSearchSuccess() {
@@ -32,10 +32,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/gifs/search' for gifs
-```
+``
         MultiResultRequest mrr = gs.getSearchRequestBuilder()
                 .setLanguage(Language.English) //search query language
                 .setOffset(5)
@@ -55,10 +55,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/stickers/search' for stickers
-```
+``
         MultiResultRequest srr = gs.getStickersSearchBuilder()
                 .setLanguage(Language.English)
                 .setOffset(5)
@@ -78,10 +78,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/gifs/{ID}' getting gif by ID
-```
+``
         SingleResultRequest srr = gs.getIDRequestBuilder()
                 .setID("feqkVgjJpYtjy")
                 .setOnSuccess(new OnSingleSearchSuccess() {
@@ -96,10 +96,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/gifs/translate' looking for gif (you don't have to specify language)
-```
+``
         SingleResultRequest srr = gs.getTranslateSearchBuilder()
                 .setQuery("pizza") //searching query
                 .setWeirdness(1) //specifying weirdness of gif
@@ -120,10 +120,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/stickers/translate' looking for single sticker(you don't have to specify language)
-```
+``
         SingleResultRequest srr = gs.getStickersTranslateSearchBuilder()
                 .setQuery("pizza") //searching query
                 .setOnSuccess(new OnSingleSearchSuccess() {
@@ -146,10 +146,10 @@
             e.printStackTrace();
         }
     }
-```
+``
 
 ## Requesting '/v1/gifs/trending' looking for trending gifs
-```
+``
         MultiResultRequest srr = gs.getTrendingRequestBuilder()
                 .setLimit(5)
                 .setOffset(5)
@@ -167,10 +167,10 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
 
 ## Requesting '/v1/stickers/trending' looking for trending stickers
-```
+``
         MultiResultRequest srr = gs.getTrendingStickersBuilder()
                 .setLimit(5)
                 .setOnSearchSuccess(new OnMultiSearchSuccess() {
@@ -187,4 +187,4 @@
         } catch (NoResultException e) {
             e.printStackTrace();
         }
-```
+``
